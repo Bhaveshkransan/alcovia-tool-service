@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+coverage/
+actions_log.jsonl
+test-results.txt
+*.log
